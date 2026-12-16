@@ -6,7 +6,7 @@ Jeu de survie à la troisième personne : on pilote un robot araignée dont la t
 
 ## ▶ Jouer
 
-**[Jouer dans le navigateur](https://LOGIN.github.io/DEPOT/)**
+**[Jouer dans le navigateur](https://xanixxxjl-source.github.io/dustbolt/)**
 
 - Sur ordinateur, avec clavier et souris, dans Chrome, Edge ou Firefox récent (WebGL 2).
 - Le jeu pèse environ 51 Mo (musiques comprises) : le premier chargement prend quelques secondes.
