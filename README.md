@@ -12,6 +12,10 @@ Jeu de survie à la troisième personne : on pilote un robot araignée dont la t
 - Le jeu pèse environ 51 Mo (musiques comprises) : le premier chargement prend quelques secondes.
 - La progression est enregistrée dans le navigateur.
 
+## Invoquer les gardiens
+
+Sur chaque carte, un gardien devient disponible à 5, 10 puis 15 minutes. Approche-toi à moins de 4 m d’un sanctuaire inutilisé et appuie sur **E**. Tu peux choisir l’ordre des sanctuaires et attendre d’être prêt. Bats le gardien en cours avant d’invoquer le suivant.
+
 ## Commandes
 
 | Action | Touche |
@@ -19,7 +23,7 @@ Jeu de survie à la troisième personne : on pilote un robot araignée dont la t
 | Se déplacer | ZQSD, WASD ou flèches |
 | Regarder | Souris (clic pour capturer le curseur) · Molette : distance · C : épaule |
 | Sauter (double saut possible) | Espace |
-| Ouvrir un coffre, activer un site | E |
+| Ouvrir un coffre, activer un site ou invoquer un gardien | E |
 | Constellation et statistiques | T |
 | Carte | M |
 | Choix de carte · spécialisation | 1, 2, 3 · 1 à 4 |
